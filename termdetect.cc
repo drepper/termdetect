@@ -771,6 +771,7 @@ namespace terminal {
         features::sync_output,
         features::grapheme,
         features::scroll_markers,
+        features::sgr_mouse,
       };
       // clang-format on
       for (const auto& e : rqm_dec_features)
@@ -924,6 +925,8 @@ namespace terminal {
         feature_set.insert(features::underlinevariants);
         // OSC9;4 supported.
         feature_set.insert(features::progress_bar);
+        // SGR mouse events are supported.
+        feature_set.insert(features::sgr_mouse);
       }
       if (is_wezterm()) {
         // OSC777 supported.
@@ -1196,12 +1199,16 @@ namespace terminal {
       return "grapheme";
     case features::mouse_event:
       return "mouse_event";
+    case features::sgr_mouse:
+      return "sgr_mouse";
     case features::iop_zones:
       return "iop_zones";
     case features::cwd:
       return "cwd";
     case features::title:
       return "title";
+    case features::blink:
+      return "blink";
     case features::kitty_graphics:
       return "kitty_graphics";
     default:
