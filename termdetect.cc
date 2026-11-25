@@ -890,6 +890,8 @@ namespace terminal {
         // OSC2 supported.
         feature_set.insert(features::title);
         feature_set.insert(features::kitty_graphics);
+        // OSC99 supported.
+        feature_set.insert(features::kitty_notification);
       }
       if (is_contour()) {
         // OSC777 supported.

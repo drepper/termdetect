@@ -256,6 +256,7 @@ namespace terminal {
     cwd,               // OSC7
     title,             // OCS2
     blink,
+    kitty_notification, // OSC99
   };
 
 
