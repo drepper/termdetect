@@ -190,7 +190,7 @@ namespace terminal {
     char_quoting = 2005,              // Enable readline character-quoting (xterm)
     newline_pasting = 2006,           // Enable readline newline pasting (xterm)
     sync_output = 2026,               // Synchronized output (contour)
-    grapheme = 2028,                  // Grapheme cluster processing (contour)
+    grapheme = 2027,                  // Grapheme cluster processing (contour)
     passive_mouse = 2029,             // Passive mouse tracking (contour)
     report_grid = 2030,               // Report grid cell selection (contour)
     palette_updates = 2031,           // Color palette updates (contour)
