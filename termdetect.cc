@@ -892,6 +892,8 @@ namespace terminal {
         feature_set.insert(features::kitty_graphics);
         // OSC99 supported.
         feature_set.insert(features::kitty_notification);
+        // OSC8 supported.
+        feature_set.insert(features::hyperlinks);
       }
       if (is_contour()) {
         // OSC777 supported.
@@ -902,6 +904,8 @@ namespace terminal {
         feature_set.insert(features::iop_zones);
         // OSC2 supported.
         feature_set.insert(features::title);
+        // OSC8 supported.
+        feature_set.insert(features::hyperlinks);
       }
       if (is_ghostty()) {
         // OSC777 supported.
@@ -915,12 +919,16 @@ namespace terminal {
         // OSC2 supported.
         feature_set.insert(features::title);
         feature_set.insert(features::kitty_graphics);
+        // OSC8 supported.
+        feature_set.insert(features::hyperlinks);
       }
       if (is_vte()) {
         feature_set.insert(features::underlinecolors);
         feature_set.insert(features::underlinevariants);
         // OSC2 supported.
         feature_set.insert(features::title);
+        // OSC8 supported.
+        feature_set.insert(features::hyperlinks);
       }
       if (is_konsole()) {
         feature_set.insert(features::underlinecolors);
@@ -929,6 +937,8 @@ namespace terminal {
         feature_set.insert(features::progress_bar);
         // SGR mouse events are supported.
         feature_set.insert(features::sgr_mouse);
+        // OSC8 supported.
+        feature_set.insert(features::hyperlinks);
       }
       if (is_wezterm()) {
         // OSC777 supported.
@@ -945,14 +955,20 @@ namespace terminal {
         // XXX Theoretically supported, but as OSC1!
         // feature_set.insert(features::title);
         feature_set.insert(features::kitty_graphics);
+        // OSC8 supported.
+        feature_set.insert(features::hyperlinks);
       }
       if (is_alacritty()) {
         feature_set.insert(features::underlinecolors);
         feature_set.insert(features::underlinevariants);
+        // OSC8 supported.
+        feature_set.insert(features::hyperlinks);
       }
       if (is_foot()) {
         feature_set.insert(features::underlinecolors);
         feature_set.insert(features::underlinevariants);
+        // OSC8 supported.
+        feature_set.insert(features::hyperlinks);
       }
       if (is_xterm()) {
         // OSC2 supported.

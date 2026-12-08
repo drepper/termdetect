@@ -257,6 +257,7 @@ namespace terminal {
     title,             // OCS2
     blink,
     kitty_notification, // OSC99
+    hyperlinks,         // OSC8
   };
 
 
