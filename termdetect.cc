@@ -892,6 +892,8 @@ namespace terminal {
         feature_set.insert(features::kitty_graphics);
         // OSC99 supported.
         feature_set.insert(features::kitty_notification);
+        // OSC9;4 supported.
+        feature_set.insert(features::progress_bar);
         // OSC8 supported.
         feature_set.insert(features::hyperlinks);
       }
@@ -1229,6 +1231,10 @@ namespace terminal {
       return "blink";
     case features::kitty_graphics:
       return "kitty_graphics";
+    case features::kitty_notification:
+      return "kitty_notification";
+    case features::hyperlinks:
+      return "hyperlinks";
     default:
       return std::format("unknown{}", std::to_underlying(feature));
     }
